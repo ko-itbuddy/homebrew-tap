@@ -2,7 +2,7 @@ class GungyeWiki < Formula
   desc "Knowledge base with checked sources"
   homepage "https://github.com/ko-itbuddy/gungye-wiki"
   url "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.0/gungye-wiki-0.10.0.tar.gz"
-  sha256 "PLACEHOLDER_SHA256"
+  sha256 "8acea02f24a0b62c0c7eb6070addbb14e93b13c6d095c1f36f67afc025ceab5b"
   license "Elastic-2.0"
 
   depends_on "git"
