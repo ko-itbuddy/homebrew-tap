@@ -1,8 +1,8 @@
 class GungyeWiki < Formula
   desc "Knowledge base with checked sources"
   homepage "https://github.com/ko-itbuddy/gungye-wiki"
-  url "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.0/gungye-wiki-0.10.0.tar.gz"
-  sha256 "8acea02f24a0b62c0c7eb6070addbb14e93b13c6d095c1f36f67afc025ceab5b"
+  url "https://github.com/ko-itbuddy/gungye-wiki/releases/download/v0.10.1/gungye-wiki-0.10.1.tar.gz"
+  sha256 "55da1ab558fe112278d8d8c1c95f2caa878ca6adfcd845b7f77d1dcd6a59b047"
   license "Elastic-2.0"
 
   depends_on "uv"
@@ -19,6 +19,6 @@ class GungyeWiki < Formula
   end
 
   test do
-    assert_match "Gungye Wiki 0.10.0", shell_output("#{bin}/gye --version")
+    assert_match "Gungye Wiki 0.10.1", shell_output("#{bin}/gye --version")
   end
 end
